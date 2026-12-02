@@ -1,30 +1,89 @@
-조회 기간 202611280000 ~ 202612030037
-  [공사] 구간 11-28 ~ 12-01
-전체 875건, 1쪽 100건
-  [공사] 구간 12-01 ~ 12-03
-전체 1977건, 1쪽 100건
-[공사] 받은 공고 2852건
-  [물품] 구간 11-28 ~ 12-01
-전체 875건, 1쪽 100건
-  [물품] 구간 12-01 ~ 12-03
-전체 1532건, 1쪽 100건
-[물품] 받은 공고 2407건
+조회 기간 202610040000 ~ 202612030748
+  [공사] 구간 10-04 ~ 10-07
+전체 650건, 1쪽 100건
+  [공사] 구간 10-07 ~ 10-10
+전체 1060건, 1쪽 100건
+  [공사] 구간 10-10 ~ 10-13
+전체 558건, 1쪽 100건
+  [공사] 구간 10-13 ~ 10-16
+전체 1737건, 1쪽 100건
+  [공사] 구간 10-16 ~ 10-19
+전체 557건, 1쪽 100건
+  [공사] 구간 10-19 ~ 10-22
+전체 1845건, 1쪽 100건
+  [공사] 구간 10-22 ~ 10-25
+전체 1175건, 1쪽 100건
+  [공사] 구간 10-25 ~ 10-28
+전체 1185건, 1쪽 100건
+  [공사] 구간 10-28 ~ 10-31
+전체 1745건, 1쪽 100건
+  [공사] 구간 10-31 ~ 11-03
+전체 690건, 1쪽 100건
+  [공사] 구간 11-03 ~ 11-06
+전체 2000건, 1쪽 100건
+  [공사] 구간 11-06 ~ 11-09
+전체 419건, 1쪽 100건
+  [공사] 구간 11-09 ~ 11-12
+전체 1963건, 1쪽 100건
+  [공사] 구간 11-12 ~ 11-15
+전체 1268건, 1쪽 100건
+  [공사] 구간 11-15 ~ 11-18
+전체 1430건, 1쪽 100건
+  [공사] 구간 11-18 ~ 11-21
+전체 2044건, 1쪽 100건
+  [공사] 구간 11-21 ~ 11-24
+전체 756건, 1쪽 100건
+  [공사] 구간 11-24 ~ 11-27
+전체 2402건, 1쪽 100건
+  [공사] 구간 11-27 ~ 11-30
+전체 792건, 1쪽 100건
+  [공사] 구간 11-30 ~ 12-03
+전체 2829건, 1쪽 100건
+  [공사] 구간 12-03 ~ 12-03
+전체 0건, 1쪽 0건
+[공사] 받은 공고 27105건
+  [물품] 구간 10-04 ~ 10-07
+전체 642건, 1쪽 100건
+  [물품] 구간 10-07 ~ 10-10
+전체 1236건, 1쪽 100건
+  [물품] 구간 10-10 ~ 10-13
+전체 719건, 1쪽 100건
+  [물품] 구간 10-13 ~ 10-16
+전체 1869건, 1쪽 100건
+  [물품] 구간 10-16 ~ 10-19
+전체 578건, 1쪽 100건
+  [물품] 구간 10-19 ~ 10-22
+전체 2046건, 1쪽 100건
+  [물품] 구간 10-22 ~ 10-25
+전체 1074건, 1쪽 100건
+  [물품] 구간 10-25 ~ 10-28
+전체 1191건, 1쪽 100건
+  [물품] 구간 10-28 ~ 10-31
+전체 1687건, 1쪽 100건
+  [물품] 구간 10-31 ~ 11-03
+전체 642건, 1쪽 100건
+  [물품] 구간 11-03 ~ 11-06
+전체 1902건, 1쪽 100건
+  [물품] 구간 11-06 ~ 11-09
+전체 508건, 1쪽 100건
+  [물품] 구간 11-09 ~ 11-12
+전체 1987건, 1쪽 100건
+  [물품] 구간 11-12 ~ 11-15
+전체 1264건, 1쪽 100건
+  [물품] 구간 11-15 ~ 11-18
+전체 1663건, 1쪽 100건
+  [물품] 구간 11-18 ~ 11-21
+전체 1925건, 1쪽 100건
+  [물품] 구간 11-21 ~ 11-24
+전체 760건, 1쪽 100건
+  [물품] 구간 11-24 ~ 11-27
+전체 2143건, 1쪽 100건
+  [물품] 구간 11-27 ~ 11-30
+전체 599건, 1쪽 100건
+  [물품] 구간 11-30 ~ 12-03
+전체 2380건, 1쪽 100건
+  [물품] 구간 12-03 ~ 12-03
+전체 4건, 1쪽 4건
+[물품] 받은 공고 26819건
 [물품] 필드 예시: ['VAT', 'arsltApplDocRcptDt', 'arsltApplDocRcptMthdNm', 'asignBdgtAmt', 'befBidBbancNo', 'bfSpecRgstNo', 'bidBeginDt', 'bidClseDt', 'bidGrntymnyPaymntYn', 'bidMethdNm', 'bidNtceDt', 'bidNtceDtlUrl', 'bidNtceNm', 'bidNtceNo', 'bidNtceOrd', 'bidNtceUrl', 'bidPrceEvlRt', 'bidPrtcptFee', 'bidPrtcptFeePaymntYn', 'bidQlfctRgstDt', 'bidWgrnteeRcptClseDt', 'brffcBidprcPermsnYn', 'chgDt', 'chgNtceRsn', 'cmmnSpldmdAgrmntClseDt', 'cmmnSpldmdAgrmntRcptdocMethd', 'cmmnSpldmdCorpRgnLmtYn', 'cmmnSpldmdMethdCd', 'cmmnSpldmdMethdNm', 'cntrctCnclsMthdNm', 'crdtrNm', 'dlvrDaynum', 'dlvrTmlmtDt', 'dlvryCndtnNm', 'dminsttCd', 'dminsttNm', 'dminsttOfclEmailAdrs', 'drwtPrdprcNum', 'dsgntCmptYn', 'dtilPrdctClsfcNo', 'dtilPrdctClsfcNoNm', 'exctvNm', 'indstrytyLmtYn', 'indutyVAT', 'infoBizYn', 'intrbidYn', 'mnfctYn', 'ntceInsttCd', 'ntceInsttNm', 'ntceInsttOfclEmailAdrs', 'ntceInsttOfclNm', 'ntceInsttOfclTelNo', 'ntceKindNm', 'ntceSpecDocUrl1', 'ntceSpecDocUrl10', 'ntceSpecDocUrl2', 'ntceSpecDocUrl3', 'ntceSpecDocUrl4', 'ntceSpecDocUrl5', 'ntceSpecDocUrl6', 'ntceSpecDocUrl7', 'ntceSpecDocUrl8', 'ntceSpecDocUrl9', 'ntceSpecFileNm1', 'ntceSpecFileNm10', 'ntceSpecFileNm2', 'ntceSpecFileNm3', 'ntceSpecFileNm4', 'ntceSpecFileNm5', 'ntceSpecFileNm6', 'ntceSpecFileNm7', 'ntceSpecFileNm8', 'ntceSpecFileNm9', 'opengDt', 'opengPlce', 'orderPlanUntyNo', 'prdctClsfcLmtYn', 'prdctQty', 'prdctSpecNm', 'prdctUnit']
-저장 완료: 누적 48494건
-조회 기간 낙찰 202611280000 ~ 202612030041 / 계약 202611280000 ~ 202612030041
-getScsbidListSttusCnstwk: 전체 1606건
-getScsbidListSttusThng: 전체 715건
-getScsbidListSttusThng: 전체 351건
-getScsbidListSttusThng: 전체 4건
-물품 낙찰(전기 품목) 25건 반영
-getOpengResultListInfoCnstwk: 전체 1429건
-getOpengResultListInfoCnstwk: 전체 553건
-getOpengResultListInfoCnstwk: 전체 517건
-getOpengResultListInfoCnstwk: 전체 1206건
-getOpengResultListInfoCnstwk: 전체 1160건
-getOpengResultListInfoCnstwk: 전체 6건
-getOpengResultListInfoCnstwk: 전체 1133건
-getOpengResultListInfoCnstwk: 전체 0건
-getCntrctInfoListCnstwk: 전체 24584건
-getCntrctInfoListCnstwk: 전체 354건
-저장 완료: 낙찰 19273건, 계약 17821건, 개찰 1순위(낙찰 예정) 2518건
+저장 완료: 누적 56215건
