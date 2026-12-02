@@ -1,89 +1,13 @@
-조회 기간 202610230000 ~ 202612022239
-  [공사] 구간 10-23 ~ 10-26
-전체 556건, 1쪽 100건
-  [공사] 구간 10-26 ~ 10-29
-전체 1820건, 1쪽 100건
-  [공사] 구간 10-29 ~ 11-01
-전체 1106건, 1쪽 100건
-  [공사] 구간 11-01 ~ 11-04
-전체 1269건, 1쪽 100건
-  [공사] 구간 11-04 ~ 11-07
-전체 1834건, 1쪽 100건
-  [공사] 구간 11-07 ~ 11-10
-전체 590건, 1쪽 100건
-  [공사] 구간 11-10 ~ 11-13
-전체 2025건, 1쪽 100건
-  [공사] 구간 11-13 ~ 11-16
-전체 630건, 1쪽 100건
-  [공사] 구간 11-16 ~ 11-19
-전체 2160건, 1쪽 100건
-  [공사] 구간 11-19 ~ 11-22
-전체 1313건, 1쪽 100건
-  [공사] 구간 11-22 ~ 11-25
-전체 1514건, 1쪽 100건
-  [공사] 구간 11-25 ~ 11-28
-전체 2406건, 1쪽 100건
+조회 기간 202611280000 ~ 202612030037
   [공사] 구간 11-28 ~ 12-01
 전체 875건, 1쪽 100건
-  [공사] 구간 12-01 ~ 12-02
-전체 1976건, 1쪽 100건
-[공사] 받은 공고 20074건
-  [물품] 구간 10-23 ~ 10-26
-전체 440건, 1쪽 100건
-  [물품] 구간 10-26 ~ 10-29
-전체 1854건, 1쪽 100건
-  [물품] 구간 10-29 ~ 11-01
-전체 1019건, 1쪽 100건
-  [물품] 구간 11-01 ~ 11-04
-전체 1345건, 1쪽 100건
-  [물품] 구간 11-04 ~ 11-07
-전체 1686건, 1쪽 100건
-  [물품] 구간 11-07 ~ 11-10
-전체 685건, 1쪽 100건
-  [물품] 구간 11-10 ~ 11-13
-전체 1957건, 1쪽 100건
-  [물품] 구간 11-13 ~ 11-16
-전체 634건, 1쪽 100건
-  [물품] 구간 11-16 ~ 11-19
-전체 2436건, 1쪽 100건
-  [물품] 구간 11-19 ~ 11-22
-전체 1159건, 1쪽 100건
-  [물품] 구간 11-22 ~ 11-25
-전체 1500건, 1쪽 100건
-  [물품] 구간 11-25 ~ 11-28
-전체 1964건, 1쪽 100건
+  [공사] 구간 12-01 ~ 12-03
+전체 1977건, 1쪽 100건
+[공사] 받은 공고 2852건
   [물품] 구간 11-28 ~ 12-01
 전체 875건, 1쪽 100건
-  [물품] 구간 12-01 ~ 12-02
+  [물품] 구간 12-01 ~ 12-03
 전체 1532건, 1쪽 100건
-[물품] 받은 공고 19086건
+[물품] 받은 공고 2407건
 [물품] 필드 예시: ['VAT', 'arsltApplDocRcptDt', 'arsltApplDocRcptMthdNm', 'asignBdgtAmt', 'befBidBbancNo', 'bfSpecRgstNo', 'bidBeginDt', 'bidClseDt', 'bidGrntymnyPaymntYn', 'bidMethdNm', 'bidNtceDt', 'bidNtceDtlUrl', 'bidNtceNm', 'bidNtceNo', 'bidNtceOrd', 'bidNtceUrl', 'bidPrceEvlRt', 'bidPrtcptFee', 'bidPrtcptFeePaymntYn', 'bidQlfctRgstDt', 'bidWgrnteeRcptClseDt', 'brffcBidprcPermsnYn', 'chgDt', 'chgNtceRsn', 'cmmnSpldmdAgrmntClseDt', 'cmmnSpldmdAgrmntRcptdocMethd', 'cmmnSpldmdCorpRgnLmtYn', 'cmmnSpldmdMethdCd', 'cmmnSpldmdMethdNm', 'cntrctCnclsMthdNm', 'crdtrNm', 'dlvrDaynum', 'dlvrTmlmtDt', 'dlvryCndtnNm', 'dminsttCd', 'dminsttNm', 'dminsttOfclEmailAdrs', 'drwtPrdprcNum', 'dsgntCmptYn', 'dtilPrdctClsfcNo', 'dtilPrdctClsfcNoNm', 'exctvNm', 'indstrytyLmtYn', 'indutyVAT', 'infoBizYn', 'intrbidYn', 'mnfctYn', 'ntceInsttCd', 'ntceInsttNm', 'ntceInsttOfclEmailAdrs', 'ntceInsttOfclNm', 'ntceInsttOfclTelNo', 'ntceKindNm', 'ntceSpecDocUrl1', 'ntceSpecDocUrl10', 'ntceSpecDocUrl2', 'ntceSpecDocUrl3', 'ntceSpecDocUrl4', 'ntceSpecDocUrl5', 'ntceSpecDocUrl6', 'ntceSpecDocUrl7', 'ntceSpecDocUrl8', 'ntceSpecDocUrl9', 'ntceSpecFileNm1', 'ntceSpecFileNm10', 'ntceSpecFileNm2', 'ntceSpecFileNm3', 'ntceSpecFileNm4', 'ntceSpecFileNm5', 'ntceSpecFileNm6', 'ntceSpecFileNm7', 'ntceSpecFileNm8', 'ntceSpecFileNm9', 'opengDt', 'opengPlce', 'orderPlanUntyNo', 'prdctClsfcLmtYn', 'prdctQty', 'prdctSpecNm', 'prdctUnit']
-저장 완료: 누적 48493건
-조회 기간 낙찰 202610230000 ~ 202612022301 / 계약 202610230000 ~ 202612022301
-getScsbidListSttusCnstwk: 전체 0건
-getScsbidListSttusCnstwk: 전체 0건
-getScsbidListSttusCnstwk: 전체 0건
-getScsbidListSttusThng: 전체 715건
-getScsbidListSttusThng: 전체 351건
-getScsbidListSttusThng: 전체 413건
-물품 낙찰(전기 품목) 35건 반영
-getOpengResultListInfoCnstwk: 전체 1429건
-getOpengResultListInfoCnstwk: 전체 553건
-getOpengResultListInfoCnstwk: 전체 517건
-getOpengResultListInfoCnstwk: 전체 1206건
-getOpengResultListInfoCnstwk: 전체 1160건
-getOpengResultListInfoCnstwk: 전체 7건
-getOpengResultListInfoCnstwk: 전체 1132건
-getOpengResultListInfoCnstwk: 전체 595건
-getCntrctInfoListCnstwk: 전체 24571건
-getCntrctInfoListCnstwk: 전체 22669건
-getCntrctInfoListCnstwk: 전체 15842건
-getCntrctInfoListCnstwk: 전체 27058건
-getCntrctInfoListCnstwk: 전체 13753건
-getCntrctInfoListCnstwk: 전체 27005건
-getCntrctInfoListCnstwk: 전체 14167건
-getCntrctInfoListCnstwk: 전체 20761건
-getCntrctInfoListCnstwk: 전체 18631건
-getCntrctInfoListCnstwk: 전체 13979건
-getCntrctInfoListCnstwk: 전체 5506건
-저장 완료: 낙찰 19278건, 계약 17816건, 개찰 1순위(낙찰 예정) 2552건
+저장 완료: 누적 48494건
