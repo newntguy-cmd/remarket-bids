@@ -13,3 +13,21 @@
 [물품] 받은 공고 3080건
 [물품] 필드 예시: ['VAT', 'arsltApplDocRcptDt', 'arsltApplDocRcptMthdNm', 'asignBdgtAmt', 'befBidBbancNo', 'bfSpecRgstNo', 'bidBeginDt', 'bidClseDt', 'bidGrntymnyPaymntYn', 'bidMethdNm', 'bidNtceDt', 'bidNtceDtlUrl', 'bidNtceNm', 'bidNtceNo', 'bidNtceOrd', 'bidNtceUrl', 'bidPrceEvlRt', 'bidPrtcptFee', 'bidPrtcptFeePaymntYn', 'bidQlfctRgstDt', 'bidWgrnteeRcptClseDt', 'brffcBidprcPermsnYn', 'chgDt', 'chgNtceRsn', 'cmmnSpldmdAgrmntClseDt', 'cmmnSpldmdAgrmntRcptdocMethd', 'cmmnSpldmdCorpRgnLmtYn', 'cmmnSpldmdMethdCd', 'cmmnSpldmdMethdNm', 'cntrctCnclsMthdNm', 'crdtrNm', 'dlvrDaynum', 'dlvrTmlmtDt', 'dlvryCndtnNm', 'dminsttCd', 'dminsttNm', 'dminsttOfclEmailAdrs', 'drwtPrdprcNum', 'dsgntCmptYn', 'dtilPrdctClsfcNo', 'dtilPrdctClsfcNoNm', 'exctvNm', 'indstrytyLmtYn', 'indutyVAT', 'infoBizYn', 'intrbidYn', 'mnfctYn', 'ntceInsttCd', 'ntceInsttNm', 'ntceInsttOfclEmailAdrs', 'ntceInsttOfclNm', 'ntceInsttOfclTelNo', 'ntceKindNm', 'ntceSpecDocUrl1', 'ntceSpecDocUrl10', 'ntceSpecDocUrl2', 'ntceSpecDocUrl3', 'ntceSpecDocUrl4', 'ntceSpecDocUrl5', 'ntceSpecDocUrl6', 'ntceSpecDocUrl7', 'ntceSpecDocUrl8', 'ntceSpecDocUrl9', 'ntceSpecFileNm1', 'ntceSpecFileNm10', 'ntceSpecFileNm2', 'ntceSpecFileNm3', 'ntceSpecFileNm4', 'ntceSpecFileNm5', 'ntceSpecFileNm6', 'ntceSpecFileNm7', 'ntceSpecFileNm8', 'ntceSpecFileNm9', 'opengDt', 'opengPlce', 'orderPlanUntyNo', 'prdctClsfcLmtYn', 'prdctQty', 'prdctSpecNm', 'prdctUnit']
 저장 완료: 누적 57874건
+조회 기간 낙찰 202611290000 ~ 202612040518 / 계약 202611290000 ~ 202612040518
+getScsbidListSttusCnstwk: 전체 2084건
+getScsbidListSttusThng: 전체 647건
+getScsbidListSttusThng: 전체 702건
+getScsbidListSttusThng: 전체 17건
+물품 낙찰(전기 품목) 40건 반영
+getOpengResultListInfoCnstwk: 전체 1394건
+getOpengResultListInfoCnstwk: 전체 1319건
+getOpengResultListInfoCnstwk: 전체 20건
+getOpengResultListInfoCnstwk: 전체 1090건
+getOpengResultListInfoCnstwk: 전체 1350건
+getOpengResultListInfoCnstwk: 전체 430건
+getOpengResultListInfoCnstwk: 전체 608건
+getOpengResultListInfoCnstwk: 전체 0건
+getCntrctInfoListCnstwk: 전체 31740건
+  17쪽 시도 1/5 실패: <urlopen error _ssl.c:994: The handshake operation timed out>
+getCntrctInfoListCnstwk: 전체 592건
+저장 완료: 낙찰 19799건, 계약 18290건, 개찰 1순위(낙찰 예정) 2702건
