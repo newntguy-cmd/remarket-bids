@@ -7,7 +7,7 @@ on:
     inputs:
       days:
         description: "며칠 전 공고까지 가져올까요 (자동 실행은 5일)"
-        default: "60"
+        default: "5"
 
 permissions:
   contents: write
