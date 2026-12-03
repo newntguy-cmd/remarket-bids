@@ -87,3 +87,30 @@
 [물품] 받은 공고 26819건
 [물품] 필드 예시: ['VAT', 'arsltApplDocRcptDt', 'arsltApplDocRcptMthdNm', 'asignBdgtAmt', 'befBidBbancNo', 'bfSpecRgstNo', 'bidBeginDt', 'bidClseDt', 'bidGrntymnyPaymntYn', 'bidMethdNm', 'bidNtceDt', 'bidNtceDtlUrl', 'bidNtceNm', 'bidNtceNo', 'bidNtceOrd', 'bidNtceUrl', 'bidPrceEvlRt', 'bidPrtcptFee', 'bidPrtcptFeePaymntYn', 'bidQlfctRgstDt', 'bidWgrnteeRcptClseDt', 'brffcBidprcPermsnYn', 'chgDt', 'chgNtceRsn', 'cmmnSpldmdAgrmntClseDt', 'cmmnSpldmdAgrmntRcptdocMethd', 'cmmnSpldmdCorpRgnLmtYn', 'cmmnSpldmdMethdCd', 'cmmnSpldmdMethdNm', 'cntrctCnclsMthdNm', 'crdtrNm', 'dlvrDaynum', 'dlvrTmlmtDt', 'dlvryCndtnNm', 'dminsttCd', 'dminsttNm', 'dminsttOfclEmailAdrs', 'drwtPrdprcNum', 'dsgntCmptYn', 'dtilPrdctClsfcNo', 'dtilPrdctClsfcNoNm', 'exctvNm', 'indstrytyLmtYn', 'indutyVAT', 'infoBizYn', 'intrbidYn', 'mnfctYn', 'ntceInsttCd', 'ntceInsttNm', 'ntceInsttOfclEmailAdrs', 'ntceInsttOfclNm', 'ntceInsttOfclTelNo', 'ntceKindNm', 'ntceSpecDocUrl1', 'ntceSpecDocUrl10', 'ntceSpecDocUrl2', 'ntceSpecDocUrl3', 'ntceSpecDocUrl4', 'ntceSpecDocUrl5', 'ntceSpecDocUrl6', 'ntceSpecDocUrl7', 'ntceSpecDocUrl8', 'ntceSpecDocUrl9', 'ntceSpecFileNm1', 'ntceSpecFileNm10', 'ntceSpecFileNm2', 'ntceSpecFileNm3', 'ntceSpecFileNm4', 'ntceSpecFileNm5', 'ntceSpecFileNm6', 'ntceSpecFileNm7', 'ntceSpecFileNm8', 'ntceSpecFileNm9', 'opengDt', 'opengPlce', 'orderPlanUntyNo', 'prdctClsfcLmtYn', 'prdctQty', 'prdctSpecNm', 'prdctUnit']
 저장 완료: 누적 56215건
+조회 기간 낙찰 202610040000 ~ 202612030848 / 계약 202610040000 ~ 202612030848
+getScsbidListSttusCnstwk: 전체 0건
+getScsbidListSttusCnstwk: 전체 0건
+getScsbidListSttusCnstwk: 전체 0건
+getScsbidListSttusCnstwk: 전체 0건
+getScsbidListSttusCnstwk: 전체 907건
+getScsbidListSttusThng: 전체 724건
+getScsbidListSttusThng: 전체 359건
+getScsbidListSttusThng: 전체 5건
+물품 낙찰(전기 품목) 25건 반영
+getOpengResultListInfoCnstwk: 전체 1428건
+getOpengResultListInfoCnstwk: 전체 555건
+getOpengResultListInfoCnstwk: 전체 516건
+getOpengResultListInfoCnstwk: 전체 1204건
+getOpengResultListInfoCnstwk: 전체 1163건
+getOpengResultListInfoCnstwk: 전체 6건
+getOpengResultListInfoCnstwk: 전체 1132건
+getOpengResultListInfoCnstwk: 전체 1건
+getCntrctInfoListCnstwk: 전체 24673건
+getCntrctInfoListCnstwk: 전체 22551건
+getCntrctInfoListCnstwk: 전체 15946건
+getCntrctInfoListCnstwk: 전체 26969건
+getCntrctInfoListCnstwk: 전체 13729건
+getCntrctInfoListCnstwk: 전체 26760건
+getCntrctInfoListCnstwk: 전체 14462건
+시간 제한으로 여기까지만 받습니다
+저장 완료: 낙찰 19273건, 계약 17817건, 개찰 1순위(낙찰 예정) 2519건
