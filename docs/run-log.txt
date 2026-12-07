@@ -15,3 +15,20 @@
 [물품] 받은 공고 2046건
 [물품] 필드 예시: ['VAT', 'arsltApplDocRcptDt', 'arsltApplDocRcptMthdNm', 'asignBdgtAmt', 'befBidBbancNo', 'bfSpecRgstNo', 'bidBeginDt', 'bidClseDt', 'bidGrntymnyPaymntYn', 'bidMethdNm', 'bidNtceDt', 'bidNtceDtlUrl', 'bidNtceNm', 'bidNtceNo', 'bidNtceOrd', 'bidNtceUrl', 'bidPrceEvlRt', 'bidPrtcptFee', 'bidPrtcptFeePaymntYn', 'bidQlfctRgstDt', 'bidWgrnteeRcptClseDt', 'brffcBidprcPermsnYn', 'chgDt', 'chgNtceRsn', 'cmmnSpldmdAgrmntClseDt', 'cmmnSpldmdAgrmntRcptdocMethd', 'cmmnSpldmdCorpRgnLmtYn', 'cmmnSpldmdMethdCd', 'cmmnSpldmdMethdNm', 'cntrctCnclsMthdNm', 'crdtrNm', 'dlvrDaynum', 'dlvrTmlmtDt', 'dlvryCndtnNm', 'dminsttCd', 'dminsttNm', 'dminsttOfclEmailAdrs', 'drwtPrdprcNum', 'dsgntCmptYn', 'dtilPrdctClsfcNo', 'dtilPrdctClsfcNoNm', 'exctvNm', 'indstrytyLmtYn', 'indutyVAT', 'infoBizYn', 'intrbidYn', 'mnfctYn', 'ntceInsttCd', 'ntceInsttNm', 'ntceInsttOfclEmailAdrs', 'ntceInsttOfclNm', 'ntceInsttOfclTelNo', 'ntceKindNm', 'ntceSpecDocUrl1', 'ntceSpecDocUrl10', 'ntceSpecDocUrl2', 'ntceSpecDocUrl3', 'ntceSpecDocUrl4', 'ntceSpecDocUrl5', 'ntceSpecDocUrl6', 'ntceSpecDocUrl7', 'ntceSpecDocUrl8', 'ntceSpecDocUrl9', 'ntceSpecFileNm1', 'ntceSpecFileNm10', 'ntceSpecFileNm2', 'ntceSpecFileNm3', 'ntceSpecFileNm4', 'ntceSpecFileNm5', 'ntceSpecFileNm6', 'ntceSpecFileNm7', 'ntceSpecFileNm8', 'ntceSpecFileNm9', 'opengDt', 'opengPlce', 'orderPlanUntyNo', 'prdctClsfcLmtYn', 'prdctQty', 'prdctSpecNm', 'prdctUnit']
 저장 완료: 누적 59019건
+조회 기간 낙찰 202612030000 ~ 202612080748 / 계약 202612030000 ~ 202612080748
+getScsbidListSttusCnstwk: 전체 1663건
+getScsbidListSttusThng: 전체 432건
+getScsbidListSttusThng: 전체 354건
+getScsbidListSttusThng: 전체 299건
+물품 낙찰(전기 품목) 33건 반영
+getOpengResultListInfoCnstwk: 전체 662건
+getOpengResultListInfoCnstwk: 전체 643건
+getOpengResultListInfoCnstwk: 전체 1395건
+getOpengResultListInfoCnstwk: 전체 1319건
+getOpengResultListInfoCnstwk: 전체 20건
+getOpengResultListInfoCnstwk: 전체 1090건
+getOpengResultListInfoCnstwk: 전체 1350건
+getOpengResultListInfoCnstwk: 전체 1건
+getCntrctInfoListCnstwk: 전체 16420건
+getCntrctInfoListCnstwk: 전체 7781건
+저장 완료: 낙찰 19730건, 계약 18370건, 개찰 1순위(낙찰 예정) 2801건
