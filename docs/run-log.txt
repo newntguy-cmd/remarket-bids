@@ -1,32 +1,17 @@
-  5쪽 시도 1/5 실패: <urlopen error _ssl.c:994: The handshake operation timed out>
-  18쪽 시도 1/5 실패: <urlopen error _ssl.c:994: The handshake operation timed out>
-조회 기간 202612020000 ~ 202612071010
-  [공사] 구간 12-02 ~ 12-05
-전체 2985건, 1쪽 100건
-  [공사] 구간 12-05 ~ 12-07
-전체 157건, 1쪽 100건
-[공사] 받은 공고 3142건
-  [물품] 구간 12-02 ~ 12-05
-전체 1991건, 1쪽 100건
-  [물품] 구간 12-05 ~ 12-07
-전체 124건, 1쪽 100건
-[물품] 받은 공고 2115건
+  16쪽 시도 1/5 실패: <urlopen error _ssl.c:994: The handshake operation timed out>
+  2쪽 시도 1/5 실패: <urlopen error _ssl.c:994: The handshake operation timed out>
+  6쪽 시도 1/5 실패: <urlopen error _ssl.c:994: The handshake operation timed out>
+  13쪽 시도 1/5 실패: <urlopen error _ssl.c:994: The handshake operation timed out>
+조회 기간 202612030000 ~ 202612080741
+  [공사] 구간 12-03 ~ 12-06
+전체 1908건, 1쪽 100건
+  [공사] 구간 12-06 ~ 12-08
+전체 1014건, 1쪽 100건
+[공사] 받은 공고 2922건
+  [물품] 구간 12-03 ~ 12-06
+전체 1227건, 1쪽 100건
+  [물품] 구간 12-06 ~ 12-08
+전체 819건, 1쪽 100건
+[물품] 받은 공고 2046건
 [물품] 필드 예시: ['VAT', 'arsltApplDocRcptDt', 'arsltApplDocRcptMthdNm', 'asignBdgtAmt', 'befBidBbancNo', 'bfSpecRgstNo', 'bidBeginDt', 'bidClseDt', 'bidGrntymnyPaymntYn', 'bidMethdNm', 'bidNtceDt', 'bidNtceDtlUrl', 'bidNtceNm', 'bidNtceNo', 'bidNtceOrd', 'bidNtceUrl', 'bidPrceEvlRt', 'bidPrtcptFee', 'bidPrtcptFeePaymntYn', 'bidQlfctRgstDt', 'bidWgrnteeRcptClseDt', 'brffcBidprcPermsnYn', 'chgDt', 'chgNtceRsn', 'cmmnSpldmdAgrmntClseDt', 'cmmnSpldmdAgrmntRcptdocMethd', 'cmmnSpldmdCorpRgnLmtYn', 'cmmnSpldmdMethdCd', 'cmmnSpldmdMethdNm', 'cntrctCnclsMthdNm', 'crdtrNm', 'dlvrDaynum', 'dlvrTmlmtDt', 'dlvryCndtnNm', 'dminsttCd', 'dminsttNm', 'dminsttOfclEmailAdrs', 'drwtPrdprcNum', 'dsgntCmptYn', 'dtilPrdctClsfcNo', 'dtilPrdctClsfcNoNm', 'exctvNm', 'indstrytyLmtYn', 'indutyVAT', 'infoBizYn', 'intrbidYn', 'mnfctYn', 'ntceInsttCd', 'ntceInsttNm', 'ntceInsttOfclEmailAdrs', 'ntceInsttOfclNm', 'ntceInsttOfclTelNo', 'ntceKindNm', 'ntceSpecDocUrl1', 'ntceSpecDocUrl10', 'ntceSpecDocUrl2', 'ntceSpecDocUrl3', 'ntceSpecDocUrl4', 'ntceSpecDocUrl5', 'ntceSpecDocUrl6', 'ntceSpecDocUrl7', 'ntceSpecDocUrl8', 'ntceSpecDocUrl9', 'ntceSpecFileNm1', 'ntceSpecFileNm10', 'ntceSpecFileNm2', 'ntceSpecFileNm3', 'ntceSpecFileNm4', 'ntceSpecFileNm5', 'ntceSpecFileNm6', 'ntceSpecFileNm7', 'ntceSpecFileNm8', 'ntceSpecFileNm9', 'opengDt', 'opengPlce', 'orderPlanUntyNo', 'prdctClsfcLmtYn', 'prdctQty', 'prdctSpecNm', 'prdctUnit']
-저장 완료: 누적 58208건
-조회 기간 낙찰 202612020000 ~ 202612071018 / 계약 202612020000 ~ 202612071018
-getScsbidListSttusCnstwk: 전체 1647건
-getScsbidListSttusThng: 전체 70건
-getScsbidListSttusThng: 전체 591건
-getScsbidListSttusThng: 전체 409건
-물품 낙찰(전기 품목) 34건 반영
-getOpengResultListInfoCnstwk: 전체 8건
-getOpengResultListInfoCnstwk: 전체 1373건
-getOpengResultListInfoCnstwk: 전체 1426건
-getOpengResultListInfoCnstwk: 전체 562건
-getOpengResultListInfoCnstwk: 전체 501건
-getOpengResultListInfoCnstwk: 전체 1208건
-getOpengResultListInfoCnstwk: 전체 1165건
-getOpengResultListInfoCnstwk: 전체 9건
-getCntrctInfoListCnstwk: 전체 15936건
-getCntrctInfoListCnstwk: 전체 9080건
-저장 완료: 낙찰 19572건, 계약 18417건, 개찰 1순위(낙찰 예정) 2651건
+저장 완료: 누적 59019건
