@@ -1,5 +1,4 @@
-  5쪽 시도 1/5 실패: <urlopen error _ssl.c:994: The handshake operation timed out>
-조회 기간 202612050000 ~ 202612100500
+조회 기간 202612050000 ~ 202612100641
   [공사] 구간 12-05 ~ 12-08
 전체 1023건, 1쪽 100건
   [공사] 구간 12-08 ~ 12-10
@@ -12,23 +11,3 @@
 [물품] 받은 공고 2306건
 [물품] 필드 예시: ['VAT', 'arsltApplDocRcptDt', 'arsltApplDocRcptMthdNm', 'asignBdgtAmt', 'befBidBbancNo', 'bfSpecRgstNo', 'bidBeginDt', 'bidClseDt', 'bidGrntymnyPaymntYn', 'bidMethdNm', 'bidNtceDt', 'bidNtceDtlUrl', 'bidNtceNm', 'bidNtceNo', 'bidNtceOrd', 'bidNtceUrl', 'bidPrceEvlRt', 'bidPrtcptFee', 'bidPrtcptFeePaymntYn', 'bidQlfctRgstDt', 'bidWgrnteeRcptClseDt', 'brffcBidprcPermsnYn', 'chgDt', 'chgNtceRsn', 'cmmnSpldmdAgrmntClseDt', 'cmmnSpldmdAgrmntRcptdocMethd', 'cmmnSpldmdCorpRgnLmtYn', 'cmmnSpldmdMethdCd', 'cmmnSpldmdMethdNm', 'cntrctCnclsMthdNm', 'crdtrNm', 'dlvrDaynum', 'dlvrTmlmtDt', 'dlvryCndtnNm', 'dminsttCd', 'dminsttNm', 'dminsttOfclEmailAdrs', 'drwtPrdprcNum', 'dsgntCmptYn', 'dtilPrdctClsfcNo', 'dtilPrdctClsfcNoNm', 'exctvNm', 'indstrytyLmtYn', 'indutyVAT', 'infoBizYn', 'intrbidYn', 'mnfctYn', 'ntceInsttCd', 'ntceInsttNm', 'ntceInsttOfclEmailAdrs', 'ntceInsttOfclNm', 'ntceInsttOfclTelNo', 'ntceKindNm', 'ntceSpecDocUrl1', 'ntceSpecDocUrl10', 'ntceSpecDocUrl2', 'ntceSpecDocUrl3', 'ntceSpecDocUrl4', 'ntceSpecDocUrl5', 'ntceSpecDocUrl6', 'ntceSpecDocUrl7', 'ntceSpecDocUrl8', 'ntceSpecDocUrl9', 'ntceSpecFileNm1', 'ntceSpecFileNm10', 'ntceSpecFileNm2', 'ntceSpecFileNm3', 'ntceSpecFileNm4', 'ntceSpecFileNm5', 'ntceSpecFileNm6', 'ntceSpecFileNm7', 'ntceSpecFileNm8', 'ntceSpecFileNm9', 'opengDt', 'opengPlce', 'orderPlanUntyNo', 'prdctClsfcLmtYn', 'prdctQty', 'prdctSpecNm', 'prdctUnit']
 저장 완료: 누적 62309건
-조회 기간 낙찰 202612050000 ~ 202612100506 / 계약 202612050000 ~ 202612100506
-getScsbidListSttusCnstwk: 전체 1982건
-getScsbidListSttusThng: 전체 749건
-getScsbidListSttusThng: 전체 428건
-  1쪽 시도 1/3 실패: <urlopen error _ssl.c:994: The handshake operation timed out>
-getScsbidListSttusThng: 전체 5건
-물품 낙찰(전기 품목) 25건 반영
-getOpengResultListInfoCnstwk: 전체 1905건
-getOpengResultListInfoCnstwk: 전체 663건
-getOpengResultListInfoCnstwk: 전체 642건
-getOpengResultListInfoCnstwk: 전체 1393건
-getOpengResultListInfoCnstwk: 전체 1319건
-getOpengResultListInfoCnstwk: 전체 20건
-getOpengResultListInfoCnstwk: 전체 1090건
-getOpengResultListInfoCnstwk: 전체 0건
-getCntrctInfoListCnstwk: 전체 26311건
-  16쪽 시도 1/5 실패: <urlopen error _ssl.c:994: The handshake operation timed out>
-  26쪽 시도 1/5 실패: <urlopen error _ssl.c:994: The handshake operation timed out>
-getCntrctInfoListCnstwk: 전체 455건
-저장 완료: 낙찰 21019건, 계약 19286건, 개찰 1순위(낙찰 예정) 3323건
