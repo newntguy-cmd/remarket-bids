@@ -1,30 +1,16 @@
-조회 기간 202612050000 ~ 202612100641
+  6쪽 시도 1/5 실패: <urlopen error _ssl.c:994: The handshake operation timed out>
+  20쪽 시도 1/5 실패: <urlopen error _ssl.c:994: The handshake operation timed out>
+  7쪽 시도 1/5 실패: <urlopen error _ssl.c:994: The handshake operation timed out>
+조회 기간 202612050000 ~ 202612101717
   [공사] 구간 12-05 ~ 12-08
 전체 1023건, 1쪽 100건
   [공사] 구간 12-08 ~ 12-10
-전체 1831건, 1쪽 100건
-[공사] 받은 공고 2854건
+전체 2422건, 1쪽 100건
+[공사] 받은 공고 3445건
   [물품] 구간 12-05 ~ 12-08
 전체 828건, 1쪽 100건
   [물품] 구간 12-08 ~ 12-10
-전체 1478건, 1쪽 100건
-[물품] 받은 공고 2306건
+전체 2013건, 1쪽 100건
+[물품] 받은 공고 2841건
 [물품] 필드 예시: ['VAT', 'arsltApplDocRcptDt', 'arsltApplDocRcptMthdNm', 'asignBdgtAmt', 'befBidBbancNo', 'bfSpecRgstNo', 'bidBeginDt', 'bidClseDt', 'bidGrntymnyPaymntYn', 'bidMethdNm', 'bidNtceDt', 'bidNtceDtlUrl', 'bidNtceNm', 'bidNtceNo', 'bidNtceOrd', 'bidNtceUrl', 'bidPrceEvlRt', 'bidPrtcptFee', 'bidPrtcptFeePaymntYn', 'bidQlfctRgstDt', 'bidWgrnteeRcptClseDt', 'brffcBidprcPermsnYn', 'chgDt', 'chgNtceRsn', 'cmmnSpldmdAgrmntClseDt', 'cmmnSpldmdAgrmntRcptdocMethd', 'cmmnSpldmdCorpRgnLmtYn', 'cmmnSpldmdMethdCd', 'cmmnSpldmdMethdNm', 'cntrctCnclsMthdNm', 'crdtrNm', 'dlvrDaynum', 'dlvrTmlmtDt', 'dlvryCndtnNm', 'dminsttCd', 'dminsttNm', 'dminsttOfclEmailAdrs', 'drwtPrdprcNum', 'dsgntCmptYn', 'dtilPrdctClsfcNo', 'dtilPrdctClsfcNoNm', 'exctvNm', 'indstrytyLmtYn', 'indutyVAT', 'infoBizYn', 'intrbidYn', 'mnfctYn', 'ntceInsttCd', 'ntceInsttNm', 'ntceInsttOfclEmailAdrs', 'ntceInsttOfclNm', 'ntceInsttOfclTelNo', 'ntceKindNm', 'ntceSpecDocUrl1', 'ntceSpecDocUrl10', 'ntceSpecDocUrl2', 'ntceSpecDocUrl3', 'ntceSpecDocUrl4', 'ntceSpecDocUrl5', 'ntceSpecDocUrl6', 'ntceSpecDocUrl7', 'ntceSpecDocUrl8', 'ntceSpecDocUrl9', 'ntceSpecFileNm1', 'ntceSpecFileNm10', 'ntceSpecFileNm2', 'ntceSpecFileNm3', 'ntceSpecFileNm4', 'ntceSpecFileNm5', 'ntceSpecFileNm6', 'ntceSpecFileNm7', 'ntceSpecFileNm8', 'ntceSpecFileNm9', 'opengDt', 'opengPlce', 'orderPlanUntyNo', 'prdctClsfcLmtYn', 'prdctQty', 'prdctSpecNm', 'prdctUnit']
-저장 완료: 누적 62309건
-조회 기간 낙찰 202612050000 ~ 202612100644 / 계약 202612050000 ~ 202612100644
-getScsbidListSttusCnstwk: 전체 1982건
-getScsbidListSttusThng: 전체 749건
-getScsbidListSttusThng: 전체 428건
-getScsbidListSttusThng: 전체 5건
-물품 낙찰(전기 품목) 25건 반영
-getOpengResultListInfoCnstwk: 전체 1905건
-getOpengResultListInfoCnstwk: 전체 663건
-getOpengResultListInfoCnstwk: 전체 642건
-getOpengResultListInfoCnstwk: 전체 1393건
-getOpengResultListInfoCnstwk: 전체 1319건
-getOpengResultListInfoCnstwk: 전체 20건
-getOpengResultListInfoCnstwk: 전체 1090건
-getOpengResultListInfoCnstwk: 전체 0건
-getCntrctInfoListCnstwk: 전체 26312건
-getCntrctInfoListCnstwk: 전체 456건
-저장 완료: 낙찰 21019건, 계약 19272건, 개찰 1순위(낙찰 예정) 3323건
+저장 완료: 누적 63435건
