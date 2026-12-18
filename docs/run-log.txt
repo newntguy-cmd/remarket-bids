@@ -1,36 +1,19 @@
-  6쪽 시도 1/5 실패: <urlopen error _ssl.c:994: The handshake operation timed out>
-  8쪽 시도 1/5 실패: Remote end closed connection without response
-  9쪽 시도 1/5 실패: Remote end closed connection without response
-  7쪽 시도 1/5 실패: Remote end closed connection without response
-조회 기간 202612130000 ~ 202612180747
-  [공사] 구간 12-13 ~ 12-16
-전체 1560건, 1쪽 100건
-  [공사] 구간 12-16 ~ 12-18
-전체 1486건, 1쪽 100건
-[공사] 받은 공고 3046건
-  [물품] 구간 12-13 ~ 12-16
-전체 1348건, 1쪽 100건
-  [물품] 구간 12-16 ~ 12-18
-전체 1172건, 1쪽 100건
-[물품] 받은 공고 2520건
-[물품] 필드 예시: ['VAT', 'arsltApplDocRcptDt', 'arsltApplDocRcptMthdNm', 'asignBdgtAmt', 'befBidBbancNo', 'bfSpecRgstNo', 'bidBeginDt', 'bidClseDt', 'bidGrntymnyPaymntYn', 'bidMethdNm', 'bidNtceDt', 'bidNtceDtlUrl', 'bidNtceNm', 'bidNtceNo', 'bidNtceOrd', 'bidNtceUrl', 'bidPrceEvlRt', 'bidPrtcptFee', 'bidPrtcptFeePaymntYn', 'bidQlfctRgstDt', 'bidWgrnteeRcptClseDt', 'brffcBidprcPermsnYn', 'chgDt', 'chgNtceRsn', 'cmmnSpldmdAgrmntClseDt', 'cmmnSpldmdAgrmntRcptdocMethd', 'cmmnSpldmdCorpRgnLmtYn', 'cmmnSpldmdMethdCd', 'cmmnSpldmdMethdNm', 'cntrctCnclsMthdNm', 'crdtrNm', 'dlvrDaynum', 'dlvrTmlmtDt', 'dlvryCndtnNm', 'dminsttCd', 'dminsttNm', 'dminsttOfclEmailAdrs', 'drwtPrdprcNum', 'dsgntCmptYn', 'dtilPrdctClsfcNo', 'dtilPrdctClsfcNoNm', 'exctvNm', 'indstrytyLmtYn', 'indutyVAT', 'infoBizYn', 'intrbidYn', 'mnfctYn', 'ntceInsttCd', 'ntceInsttNm', 'ntceInsttOfclEmailAdrs', 'ntceInsttOfclNm', 'ntceInsttOfclTelNo', 'ntceKindNm', 'ntceSpecDocUrl1', 'ntceSpecDocUrl10', 'ntceSpecDocUrl2', 'ntceSpecDocUrl3', 'ntceSpecDocUrl4', 'ntceSpecDocUrl5', 'ntceSpecDocUrl6', 'ntceSpecDocUrl7', 'ntceSpecDocUrl8', 'ntceSpecDocUrl9', 'ntceSpecFileNm1', 'ntceSpecFileNm10', 'ntceSpecFileNm2', 'ntceSpecFileNm3', 'ntceSpecFileNm4', 'ntceSpecFileNm5', 'ntceSpecFileNm6', 'ntceSpecFileNm7', 'ntceSpecFileNm8', 'ntceSpecFileNm9', 'opengDt', 'opengPlce', 'orderPlanUntyNo', 'prdctClsfcLmtYn', 'prdctQty', 'prdctSpecNm', 'prdctUnit']
-저장 완료: 누적 66367건
-조회 기간 낙찰 202612130000 ~ 202612180753 / 계약 202612130000 ~ 202612180753
-getScsbidListSttusCnstwk: 전체 3130건
   4쪽 시도 1/5 실패: Remote end closed connection without response
-getScsbidListSttusThng: 전체 800건
-getScsbidListSttusThng: 전체 824건
-getScsbidListSttusThng: 전체 14건
-물품 낙찰(전기 품목) 55건 반영
-getOpengResultListInfoCnstwk: 전체 1487건
-getOpengResultListInfoCnstwk: 전체 1628건
-getOpengResultListInfoCnstwk: 전체 7건
-getOpengResultListInfoCnstwk: 전체 1648건
-getOpengResultListInfoCnstwk: 전체 1905건
-getOpengResultListInfoCnstwk: 전체 662건
-getOpengResultListInfoCnstwk: 전체 642건
-getOpengResultListInfoCnstwk: 전체 1건
-getCntrctInfoListCnstwk: 전체 38511건
+  7쪽 시도 1/5 실패: Remote end closed connection without response
   11쪽 시도 1/5 실패: Remote end closed connection without response
-getCntrctInfoListCnstwk: 전체 649건
-저장 완료: 낙찰 23403건, 계약 21370건, 개찰 1순위(낙찰 예정) 3402건
+  14쪽 시도 1/5 실패: Remote end closed connection without response
+  20쪽 시도 1/5 실패: Remote end closed connection without response
+  11쪽 시도 1/5 실패: Remote end closed connection without response
+조회 기간 202612140000 ~ 202612190640
+  [공사] 구간 12-14 ~ 12-17
+전체 2302건, 1쪽 100건
+  [공사] 구간 12-17 ~ 12-19
+전체 1308건, 1쪽 100건
+[공사] 받은 공고 3610건
+  [물품] 구간 12-14 ~ 12-17
+전체 2026건, 1쪽 100건
+  [물품] 구간 12-17 ~ 12-19
+전체 920건, 1쪽 100건
+[물품] 받은 공고 2946건
+[물품] 필드 예시: ['VAT', 'arsltApplDocRcptDt', 'arsltApplDocRcptMthdNm', 'asignBdgtAmt', 'befBidBbancNo', 'bfSpecRgstNo', 'bidBeginDt', 'bidClseDt', 'bidGrntymnyPaymntYn', 'bidMethdNm', 'bidNtceDt', 'bidNtceDtlUrl', 'bidNtceNm', 'bidNtceNo', 'bidNtceOrd', 'bidNtceUrl', 'bidPrceEvlRt', 'bidPrtcptFee', 'bidPrtcptFeePaymntYn', 'bidQlfctRgstDt', 'bidWgrnteeRcptClseDt', 'brffcBidprcPermsnYn', 'chgDt', 'chgNtceRsn', 'cmmnSpldmdAgrmntClseDt', 'cmmnSpldmdAgrmntRcptdocMethd', 'cmmnSpldmdCorpRgnLmtYn', 'cmmnSpldmdMethdCd', 'cmmnSpldmdMethdNm', 'cntrctCnclsMthdNm', 'crdtrNm', 'dlvrDaynum', 'dlvrTmlmtDt', 'dlvryCndtnNm', 'dminsttCd', 'dminsttNm', 'dminsttOfclEmailAdrs', 'drwtPrdprcNum', 'dsgntCmptYn', 'dtilPrdctClsfcNo', 'dtilPrdctClsfcNoNm', 'exctvNm', 'indstrytyLmtYn', 'indutyVAT', 'infoBizYn', 'intrbidYn', 'mnfctYn', 'ntceInsttCd', 'ntceInsttNm', 'ntceInsttOfclEmailAdrs', 'ntceInsttOfclNm', 'ntceInsttOfclTelNo', 'ntceKindNm', 'ntceSpecDocUrl1', 'ntceSpecDocUrl10', 'ntceSpecDocUrl2', 'ntceSpecDocUrl3', 'ntceSpecDocUrl4', 'ntceSpecDocUrl5', 'ntceSpecDocUrl6', 'ntceSpecDocUrl7', 'ntceSpecDocUrl8', 'ntceSpecDocUrl9', 'ntceSpecFileNm1', 'ntceSpecFileNm10', 'ntceSpecFileNm2', 'ntceSpecFileNm3', 'ntceSpecFileNm4', 'ntceSpecFileNm5', 'ntceSpecFileNm6', 'ntceSpecFileNm7', 'ntceSpecFileNm8', 'ntceSpecFileNm9', 'opengDt', 'opengPlce', 'orderPlanUntyNo', 'prdctClsfcLmtYn', 'prdctQty', 'prdctSpecNm', 'prdctUnit']
+저장 완료: 누적 66493건
