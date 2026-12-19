@@ -393,6 +393,20 @@ def main():
                 "rate": v.get("rate") or "", "np": v.get("np") or "", "d": v.get("d") or "",
                 "u": u, "b": cb, **({"ct": "물품"} if v.get("ct") == "물품" else {}),
             })
+    # 계약정보(착공일·준공일·계약 업체) 붙이기
+    try:
+        cn = json.load(open("docs/cntrct.json", encoding="utf-8"))
+        hit = 0
+        for r in rows:
+            c = cn.get(r["id"].split("-")[0])
+            if c:
+                hit += 1
+                if c.get("cs"): r["cs"] = c["cs"]
+                if c.get("ce"): r["ce"] = c["ce"]
+                if c.get("cc"): r["cc"] = c["cc"][0] + (" 외 %d곳" % (len(c["cc"]) - 1) if len(c["cc"]) > 1 else "")
+        print("계약정보 연결", hit, "건")
+    except Exception as e:
+        print("계약정보 없음(건너뜀):", str(e)[:120])
     rows.sort(key=lambda r: (r["d"], r["amt"]), reverse=True)
     try:
         debug_biz(corp)
