@@ -67,6 +67,8 @@ def parse(b, name):
                 continue
             s = str(g("s") or "").strip()
             u = str(g("u") or "").strip()
+            if u in ("인", "명") or n.replace(" ", "") in ("기계공사", "전기공사", "건축공사", "토목공사", "조경공사", "통신공사", "소방공사"):
+                continue
             amt = 0.0
             if col["t"] is not None and col["t"] + 1 < len(row):
                 amt = num(row[col["t"] + 1]) or 0.0  # 합계(단가, 금액) 중 금액
