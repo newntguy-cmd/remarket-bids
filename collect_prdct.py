@@ -5,7 +5,7 @@ import os, json, time, urllib.request, urllib.parse, datetime as dt
 KEY = urllib.parse.unquote(os.environ["DATA_GO_KR_KEY"].strip())
 H = "https://apis.data.go.kr/1230000/ao/UsrInfoService02/"
 OUT = "docs/prdct.json"
-MAX = int(os.environ.get("MAX") or 2500)
+MAX = int(os.environ.get("MAX") or 600)
 KST = dt.timezone(dt.timedelta(hours=9))
 
 

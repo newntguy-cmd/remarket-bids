@@ -1,12 +1,12 @@
 name: collect-products
 on:
   schedule:
-    - cron: "13 20 * * *"  # 한국시간 새벽 05:13
+    - cron: "13 8,20 * * *"  # 한국시간 05:13, 17:13
   workflow_dispatch:
     inputs:
       max:
         description: "이번에 받을 업체 수"
-        default: "2500"
+        default: "600"
 permissions:
   contents: write
 jobs:
