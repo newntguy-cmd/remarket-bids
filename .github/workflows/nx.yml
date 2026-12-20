@@ -1,0 +1,30 @@
+name: collect-nx
+on:
+  schedule:
+    - cron: "23 21 * * *"  # 한국시간 오전 06:23
+  workflow_dispatch:
+    inputs:
+      max:
+        description: "이번에 처리할 현장 수"
+        default: "600"
+permissions:
+  contents: write
+jobs:
+  c:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: 내역서 품목 뽑기
+        env:
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
+          MAX: ${{ inputs.max }}
+        run: pip install -q openpyxl xlrd && python3 collect_nx.py
+      - name: 저장
+        run: |
+          git config user.name "bid-bot"
+          git config user.email "bid-bot@users.noreply.github.com"
+          git add docs/nx docs/nx_done.json
+          git diff --cached --quiet || git commit -m "update nx"
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main
