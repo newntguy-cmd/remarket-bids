@@ -4,17 +4,20 @@ import os, json, time, urllib.request, urllib.parse, datetime as dt
 
 KEY = urllib.parse.unquote(os.environ["DATA_GO_KR_KEY"].strip())
 URL = "https://apis.data.go.kr/1230000/as/ScsbidInfoService/getOpengResultListInfoCnstwkPreparPcDetail"
+BURL = "https://apis.data.go.kr/1230000/ad/BidPublicInfoService/getBidPblancListInfoCnstwkBsisAmount"
+BOUT = "docs/bsis.json"
 OUT = "docs/sajung.json"
 DAYS = int(os.environ.get("DAYS") or 3)
 KEEP = 400
 KST = dt.timezone(dt.timedelta(hours=9))
 
 
-def page(b, e, p):
+def page(b, e, p, url=None):
+    url = url or URL
     q = {"serviceKey": KEY, "type": "json", "pageNo": p, "numOfRows": 999, "inqryDiv": "1", "inqryBgnDt": b, "inqryEndDt": e}
     for t in range(4):
         try:
-            j = json.loads(urllib.request.urlopen(URL + "?" + urllib.parse.urlencode(q, quote_via=urllib.parse.quote), timeout=60).read().decode())
+            j = json.loads(urllib.request.urlopen(url + "?" + urllib.parse.urlencode(q, quote_via=urllib.parse.quote), timeout=60).read().decode())
             body = j["response"]["body"]
             it = body.get("items") or []
             if isinstance(it, dict): it = it.get("item") or []
@@ -66,5 +69,38 @@ def main():
     print(f"이번 {add}건, 누적 {len(db)}건")
 
 
+def bsis():
+    """진행 중인 공고의 기초금액(입찰 전 공개) — 최근 12일 등록분"""
+    try:
+        db = json.load(open(BOUT, encoding="utf-8"))
+    except Exception:
+        db = {}
+    today = dt.datetime.now(KST).date()
+    n = 0
+    for k in range(12):
+        s = (today - dt.timedelta(days=k)).strftime("%Y%m%d")
+        p = 1
+        while True:
+            try:
+                its, tot = page(s + "0000", s + "2359", p, BURL)
+            except Exception as ex:
+                print("기초금액 실패", s, ex); break
+            for x in its:
+                try:
+                    b = int(x.get("bssamt") or 0)
+                except ValueError:
+                    b = 0
+                if b > 0 and x.get("bidNtceNo"):
+                    db[x["bidNtceNo"]] = [b, x.get("rsrvtnPrceRngBgnRate") or "", x.get("rsrvtnPrceRngEndRate") or "", (x.get("inptDt") or "")[:10]]
+                    n += 1
+            if p * 999 >= tot or not its: break
+            p += 1
+    cut = (today - dt.timedelta(days=60)).isoformat()
+    db = {k: v for k, v in db.items() if (v[3] or "9") >= cut}
+    json.dump(db, open(BOUT, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    print(f"기초금액 {n}건, 누적 {len(db)}건")
+
+
 if __name__ == "__main__":
     main()
+    bsis()
