@@ -403,7 +403,15 @@ def main():
                 hit += 1
                 if c.get("cs"): r["cs"] = c["cs"]
                 if c.get("ce"): r["ce"] = c["ce"]
-                if c.get("cc"): r["cc"] = c["cc"][0] + (" 외 %d곳" % (len(c["cc"]) - 1) if len(c["cc"]) > 1 else "")
+                if c.get("cc"):
+                    _n = lambda s: re.sub(r"\(주\)|주식회사|㈜|\(유\)|유한회사|\(합\)|합자회사|\s", "", s or "")
+                    names = c["cc"]
+                    mine = any(_n(x) == _n(r.get("co")) for x in names)
+                    if len(names) > 1:
+                        # 여러 회사가 함께 계약한 공동도급: 낙찰 업체가 들어 있으면 그 이름을 앞에
+                        r["cc"] = (r.get("co") if mine else names[0]) + " 외 %d곳 공동도급" % (len(names) - 1)
+                    else:
+                        r["cc"] = r.get("co") if mine else names[0]
         print("계약정보 연결", hit, "건")
     except Exception as e:
         print("계약정보 없음(건너뜀):", str(e)[:120])
