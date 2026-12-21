@@ -419,8 +419,10 @@ def main():
             if names:
                 if len(names) > 1:
                     r["cc"] = (r.get("co") if mine else names[0]) + " 외 %d곳 공동도급" % (len(names) - 1)
+                elif mine:
+                    r["ck"] = 1  # 계약 업체 = 낙찰 업체 (파일을 가볍게)
                 else:
-                    r["cc"] = r.get("co") if mine else names[0]
+                    r["cc"] = names[0]
         print("계약정보 연결", hit, "건, 업체·금액이 안 맞아 뺀", skip, "건")
     except Exception as e:
         print("계약정보 없음(건너뜀):", str(e)[:120])
