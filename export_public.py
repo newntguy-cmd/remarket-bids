@@ -6,6 +6,7 @@
 환경변수 SITE_PASSWORD 가 있으면 잠긴 파일을, 없으면 평문 json 을 읽습니다.
 """
 import datetime as dt
+import html
 import json
 import os
 import re
@@ -396,23 +397,31 @@ def main():
     # 계약정보(착공일·준공일·계약 업체) 붙이기
     try:
         cn = json.load(open("docs/cntrct.json", encoding="utf-8"))
-        hit = 0
+        hit = skip = 0
         for r in rows:
             c = cn.get(r["id"].split("-")[0])
-            if c:
-                hit += 1
-                if c.get("cs"): r["cs"] = c["cs"]
-                if c.get("ce"): r["ce"] = c["ce"]
-                if c.get("cc"):
-                    _n = lambda s: re.sub(r"\(주\)|주식회사|㈜|\(유\)|유한회사|\(합\)|합자회사|\s", "", s or "")
-                    names = c["cc"]
-                    mine = any(_n(x) == _n(r.get("co")) for x in names)
-                    if len(names) > 1:
-                        # 여러 회사가 함께 계약한 공동도급: 낙찰 업체가 들어 있으면 그 이름을 앞에
-                        r["cc"] = (r.get("co") if mine else names[0]) + " 외 %d곳 공동도급" % (len(names) - 1)
-                    else:
-                        r["cc"] = r.get("co") if mine else names[0]
-        print("계약정보 연결", hit, "건")
+            if not c:
+                continue
+            # 같은 공고번호에 여러 건(분할 발주)이 있을 수 있어, 낙찰 업체 또는 금액이 맞을 때만 붙입니다
+            _n = lambda s: re.sub(r"\(주\)|주식회사|㈜|\(유\)|유한회사|\(합\)|합자회사|\s", "", html.unescape(s or ""))
+            names = [html.unescape(x) for x in (c.get("cc") or [])]
+            mine = any(_n(x) == _n(r.get("co")) for x in names)
+            try:
+                same_amt = abs(float(c.get("ca") or 0) - float(r.get("amt") or 0)) <= 0.03 * float(r.get("amt") or 1)
+            except (TypeError, ValueError):
+                same_amt = False
+            if not (mine or same_amt):
+                skip += 1
+                continue
+            hit += 1
+            if c.get("cs"): r["cs"] = c["cs"]
+            if c.get("ce"): r["ce"] = c["ce"]
+            if names:
+                if len(names) > 1:
+                    r["cc"] = (r.get("co") if mine else names[0]) + " 외 %d곳 공동도급" % (len(names) - 1)
+                else:
+                    r["cc"] = r.get("co") if mine else names[0]
+        print("계약정보 연결", hit, "건, 업체·금액이 안 맞아 뺀", skip, "건")
     except Exception as e:
         print("계약정보 없음(건너뜀):", str(e)[:120])
     rows.sort(key=lambda r: (r["d"], r["amt"]), reverse=True)
