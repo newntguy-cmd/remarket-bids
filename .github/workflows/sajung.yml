@@ -1,0 +1,30 @@
+name: collect-sajung
+on:
+  schedule:
+    - cron: "53 18 * * *"  # 한국시간 새벽 03:53
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "며칠 전 계약까지 가져올까요"
+        default: "3"
+permissions:
+  contents: write
+jobs:
+  c:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: 사정률 모으기
+        env:
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
+          DAYS: ${{ inputs.days }}
+        run: python3 collect_sajung.py
+      - name: 저장
+        run: |
+          git config user.name "bid-bot"
+          git config user.email "bid-bot@users.noreply.github.com"
+          git add docs/sajung.json
+          git diff --cached --quiet || git commit -m "update sajung"
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main
