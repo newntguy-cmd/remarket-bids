@@ -16,3 +16,24 @@
 [물품] 받은 공고 1415건
 [물품] 필드 예시: ['VAT', 'arsltApplDocRcptDt', 'arsltApplDocRcptMthdNm', 'asignBdgtAmt', 'befBidBbancNo', 'bfSpecRgstNo', 'bidBeginDt', 'bidClseDt', 'bidGrntymnyPaymntYn', 'bidMethdNm', 'bidNtceDt', 'bidNtceDtlUrl', 'bidNtceNm', 'bidNtceNo', 'bidNtceOrd', 'bidNtceUrl', 'bidPrceEvlRt', 'bidPrtcptFee', 'bidPrtcptFeePaymntYn', 'bidQlfctRgstDt', 'bidWgrnteeRcptClseDt', 'brffcBidprcPermsnYn', 'chgDt', 'chgNtceRsn', 'cmmnSpldmdAgrmntClseDt', 'cmmnSpldmdAgrmntRcptdocMethd', 'cmmnSpldmdCorpRgnLmtYn', 'cmmnSpldmdMethdCd', 'cmmnSpldmdMethdNm', 'cntrctCnclsMthdNm', 'crdtrNm', 'dlvrDaynum', 'dlvrTmlmtDt', 'dlvryCndtnNm', 'dminsttCd', 'dminsttNm', 'dminsttOfclEmailAdrs', 'drwtPrdprcNum', 'dsgntCmptYn', 'dtilPrdctClsfcNo', 'dtilPrdctClsfcNoNm', 'exctvNm', 'indstrytyLmtYn', 'indutyVAT', 'infoBizYn', 'intrbidYn', 'mnfctYn', 'ntceInsttCd', 'ntceInsttNm', 'ntceInsttOfclEmailAdrs', 'ntceInsttOfclNm', 'ntceInsttOfclTelNo', 'ntceKindNm', 'ntceSpecDocUrl1', 'ntceSpecDocUrl10', 'ntceSpecDocUrl2', 'ntceSpecDocUrl3', 'ntceSpecDocUrl4', 'ntceSpecDocUrl5', 'ntceSpecDocUrl6', 'ntceSpecDocUrl7', 'ntceSpecDocUrl8', 'ntceSpecDocUrl9', 'ntceSpecFileNm1', 'ntceSpecFileNm10', 'ntceSpecFileNm2', 'ntceSpecFileNm3', 'ntceSpecFileNm4', 'ntceSpecFileNm5', 'ntceSpecFileNm6', 'ntceSpecFileNm7', 'ntceSpecFileNm8', 'ntceSpecFileNm9', 'opengDt', 'opengPlce', 'orderPlanUntyNo', 'prdctClsfcLmtYn', 'prdctQty', 'prdctSpecNm', 'prdctUnit']
 저장 완료: 누적 63818건
+조회 기간 낙찰 202612170000 ~ 202612220645 / 계약 202612170000 ~ 202612220645
+getScsbidListSttusCnstwk: 전체 2506건
+getScsbidListSttusThng: 전체 445건
+  1쪽 시도 1/3 실패: Remote end closed connection without response
+getScsbidListSttusThng: 전체 432건
+getScsbidListSttusThng: 전체 374건
+물품 낙찰(전기 품목) 32건 반영
+getOpengResultListInfoCnstwk: 전체 511건
+getOpengResultListInfoCnstwk: 전체 597건
+getOpengResultListInfoCnstwk: 전체 1487건
+  2쪽 시도 1/5 실패: Remote end closed connection without response
+getOpengResultListInfoCnstwk: 전체 1628건
+getOpengResultListInfoCnstwk: 전체 7건
+getOpengResultListInfoCnstwk: 전체 1649건
+getOpengResultListInfoCnstwk: 전체 1904건
+getOpengResultListInfoCnstwk: 전체 0건
+getCntrctInfoListCnstwk: 전체 22008건
+  15쪽 시도 1/5 실패: Remote end closed connection without response
+  18쪽 시도 1/5 실패: Remote end closed connection without response
+getCntrctInfoListCnstwk: 전체 10267건
+저장 완료: 낙찰 21805건, 계약 19891건, 개찰 1순위(낙찰 예정) 4233건
