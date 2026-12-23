@@ -1,30 +1,29 @@
-조회 기간 202612190000 ~ 202612240641
+  1쪽 시도 1/3 실패: <urlopen error timed out>
+  1쪽 시도 2/3 실패: <urlopen error timed out>
+  1쪽 시도 3/3 실패: <urlopen error timed out>
+키 방식 시도 실패: <urlopen error timed out>
+주의: 모든 키 방식이 실패했습니다(이번에는 새 공고 없이 진행): <urlopen error timed out>
+  1쪽 시도 1/3 실패: <urlopen error timed out>
+  1쪽 시도 2/3 실패: <urlopen error timed out>
+  1쪽 시도 3/3 실패: <urlopen error timed out>
+키 방식 시도 실패: <urlopen error timed out>
+주의: 모든 키 방식이 실패했습니다(이번에는 새 공고 없이 진행): <urlopen error timed out>
+  1쪽 시도 1/3 실패: <urlopen error timed out>
+  1쪽 시도 2/3 실패: <urlopen error timed out>
+  1쪽 시도 3/3 실패: <urlopen error timed out>
+키 방식 시도 실패: <urlopen error timed out>
+주의: 모든 키 방식이 실패했습니다(이번에는 새 공고 없이 진행): <urlopen error timed out>
+  1쪽 시도 1/3 실패: <urlopen error timed out>
+  1쪽 시도 2/3 실패: <urlopen error timed out>
+  1쪽 시도 3/3 실패: <urlopen error timed out>
+키 방식 시도 실패: <urlopen error timed out>
+주의: 모든 키 방식이 실패했습니다(이번에는 새 공고 없이 진행): <urlopen error timed out>
+조회 기간 202612190000 ~ 202612240843
   [공사] 구간 12-19 ~ 12-22
-전체 615건, 1쪽 100건
   [공사] 구간 12-22 ~ 12-24
-전체 988건, 1쪽 100건
-[공사] 받은 공고 1603건
+[공사] 받은 공고 0건
   [물품] 구간 12-19 ~ 12-22
-전체 495건, 1쪽 100건
   [물품] 구간 12-22 ~ 12-24
-전체 843건, 1쪽 100건
-[물품] 받은 공고 1338건
-[물품] 필드 예시: ['VAT', 'arsltApplDocRcptDt', 'arsltApplDocRcptMthdNm', 'asignBdgtAmt', 'befBidBbancNo', 'bfSpecRgstNo', 'bidBeginDt', 'bidClseDt', 'bidGrntymnyPaymntYn', 'bidMethdNm', 'bidNtceDt', 'bidNtceDtlUrl', 'bidNtceNm', 'bidNtceNo', 'bidNtceOrd', 'bidNtceUrl', 'bidPrceEvlRt', 'bidPrtcptFee', 'bidPrtcptFeePaymntYn', 'bidQlfctRgstDt', 'bidWgrnteeRcptClseDt', 'brffcBidprcPermsnYn', 'chgDt', 'chgNtceRsn', 'cmmnSpldmdAgrmntClseDt', 'cmmnSpldmdAgrmntRcptdocMethd', 'cmmnSpldmdCorpRgnLmtYn', 'cmmnSpldmdMethdCd', 'cmmnSpldmdMethdNm', 'cntrctCnclsMthdNm', 'crdtrNm', 'dlvrDaynum', 'dlvrTmlmtDt', 'dlvryCndtnNm', 'dminsttCd', 'dminsttNm', 'dminsttOfclEmailAdrs', 'drwtPrdprcNum', 'dsgntCmptYn', 'dtilPrdctClsfcNo', 'dtilPrdctClsfcNoNm', 'exctvNm', 'indstrytyLmtYn', 'indutyVAT', 'infoBizYn', 'intrbidYn', 'mnfctYn', 'ntceInsttCd', 'ntceInsttNm', 'ntceInsttOfclEmailAdrs', 'ntceInsttOfclNm', 'ntceInsttOfclTelNo', 'ntceKindNm', 'ntceSpecDocUrl1', 'ntceSpecDocUrl10', 'ntceSpecDocUrl2', 'ntceSpecDocUrl3', 'ntceSpecDocUrl4', 'ntceSpecDocUrl5', 'ntceSpecDocUrl6', 'ntceSpecDocUrl7', 'ntceSpecDocUrl8', 'ntceSpecDocUrl9', 'ntceSpecFileNm1', 'ntceSpecFileNm10', 'ntceSpecFileNm2', 'ntceSpecFileNm3', 'ntceSpecFileNm4', 'ntceSpecFileNm5', 'ntceSpecFileNm6', 'ntceSpecFileNm7', 'ntceSpecFileNm8', 'ntceSpecFileNm9', 'opengDt', 'opengPlce', 'orderPlanUntyNo', 'prdctClsfcLmtYn', 'prdctQty', 'prdctSpecNm', 'prdctUnit']
+[물품] 받은 공고 0건
 저장 완료: 누적 64357건
-조회 기간 낙찰 202612190000 ~ 202612240644 / 계약 202612190000 ~ 202612240644
-getScsbidListSttusCnstwk: 전체 2739건
-getScsbidListSttusThng: 전체 957건
-getScsbidListSttusThng: 전체 444건
-getScsbidListSttusThng: 전체 32건
-물품 낙찰(전기 품목) 34건 반영
-getOpengResultListInfoCnstwk: 전체 1457건
-getOpengResultListInfoCnstwk: 전체 510건
-getOpengResultListInfoCnstwk: 전체 597건
-getOpengResultListInfoCnstwk: 전체 1487건
-getOpengResultListInfoCnstwk: 전체 1628건
-getOpengResultListInfoCnstwk: 전체 7건
-getOpengResultListInfoCnstwk: 전체 1649건
-getOpengResultListInfoCnstwk: 전체 0건
-getCntrctInfoListCnstwk: 전체 33709건
-getCntrctInfoListCnstwk: 전체 709건
-저장 완료: 낙찰 23033건, 계약 21194건, 개찰 1순위(낙찰 예정) 3847건
+입찰공고 API 호출이 모두 실패했습니다. 저장된 데이터는 그대로입니다. 주소 변경·인증키 상태를 확인하세요.
