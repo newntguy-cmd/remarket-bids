@@ -11,3 +11,28 @@
 [물품] 받은 공고 1649건
 [물품] 필드 예시: ['VAT', 'arsltApplDocRcptDt', 'arsltApplDocRcptMthdNm', 'asignBdgtAmt', 'befBidBbancNo', 'bfSpecRgstNo', 'bidBeginDt', 'bidClseDt', 'bidGrntymnyPaymntYn', 'bidMethdNm', 'bidNtceDt', 'bidNtceDtlUrl', 'bidNtceNm', 'bidNtceNo', 'bidNtceOrd', 'bidNtceUrl', 'bidPrceEvlRt', 'bidPrtcptFee', 'bidPrtcptFeePaymntYn', 'bidQlfctRgstDt', 'bidWgrnteeRcptClseDt', 'brffcBidprcPermsnYn', 'chgDt', 'chgNtceRsn', 'cmmnSpldmdAgrmntClseDt', 'cmmnSpldmdAgrmntRcptdocMethd', 'cmmnSpldmdCorpRgnLmtYn', 'cmmnSpldmdMethdCd', 'cmmnSpldmdMethdNm', 'cntrctCnclsMthdNm', 'crdtrNm', 'dlvrDaynum', 'dlvrTmlmtDt', 'dlvryCndtnNm', 'dminsttCd', 'dminsttNm', 'dminsttOfclEmailAdrs', 'drwtPrdprcNum', 'dsgntCmptYn', 'dtilPrdctClsfcNo', 'dtilPrdctClsfcNoNm', 'exctvNm', 'indstrytyLmtYn', 'indutyVAT', 'infoBizYn', 'intrbidYn', 'mnfctYn', 'ntceInsttCd', 'ntceInsttNm', 'ntceInsttOfclEmailAdrs', 'ntceInsttOfclNm', 'ntceInsttOfclTelNo', 'ntceKindNm', 'ntceSpecDocUrl1', 'ntceSpecDocUrl10', 'ntceSpecDocUrl2', 'ntceSpecDocUrl3', 'ntceSpecDocUrl4', 'ntceSpecDocUrl5', 'ntceSpecDocUrl6', 'ntceSpecDocUrl7', 'ntceSpecDocUrl8', 'ntceSpecDocUrl9', 'ntceSpecFileNm1', 'ntceSpecFileNm10', 'ntceSpecFileNm2', 'ntceSpecFileNm3', 'ntceSpecFileNm4', 'ntceSpecFileNm5', 'ntceSpecFileNm6', 'ntceSpecFileNm7', 'ntceSpecFileNm8', 'ntceSpecFileNm9', 'opengDt', 'opengPlce', 'orderPlanUntyNo', 'prdctClsfcLmtYn', 'prdctQty', 'prdctSpecNm', 'prdctUnit']
 저장 완료: 누적 65011건
+조회 기간 낙찰 202612200000 ~ 202612250828 / 계약 202612200000 ~ 202612250828
+getScsbidListSttusCnstwk: 전체 3292건
+getScsbidListSttusThng: 전체 888건
+getScsbidListSttusThng: 전체 888건
+  1쪽 시도 1/3 실패: Remote end closed connection without response
+getScsbidListSttusThng: 전체 28건
+물품 낙찰(전기 품목) 47건 반영
+getOpengResultListInfoCnstwk: 전체 1236건
+  2쪽 시도 1/5 실패: Remote end closed connection without response
+  2쪽 시도 2/5 실패: Remote end closed connection without response
+getOpengResultListInfoCnstwk: 전체 1332건
+  1쪽 시도 1/3 실패: Remote end closed connection without response
+getOpengResultListInfoCnstwk: 전체 10건
+getOpengResultListInfoCnstwk: 전체 1301건
+getOpengResultListInfoCnstwk: 전체 1767건
+getOpengResultListInfoCnstwk: 전체 641건
+getOpengResultListInfoCnstwk: 전체 715건
+  1쪽 시도 1/3 실패: <urlopen error _ssl.c:994: The handshake operation timed out>
+getOpengResultListInfoCnstwk: 전체 2건
+getCntrctInfoListCnstwk: 전체 42102건
+  2쪽 시도 1/5 실패: Remote end closed connection without response
+  14쪽 시도 1/5 실패: Remote end closed connection without response
+  16쪽 시도 1/5 실패: Remote end closed connection without response
+getCntrctInfoListCnstwk: 전체 1026건
+저장 완료: 낙찰 23675건, 계약 21876건, 개찰 1순위(낙찰 예정) 3656건
